@@ -1,24 +1,31 @@
 # Buchstabenpaare
 
-Welche Buchstaben stehen in einem deutschen Text nebeneinander? Dieses Datenprojekt zählt Buchstabenverbindungen und macht ihre Häufigkeit in Netzwerk- und Chord-Diagrammen sichtbar. Die finalen Infografiken zeigen Vokalpaare und Konsonantenpaare getrennt, mit einem dunklen Hintergrund und Farbverläufen zwischen den beteiligten Buchstaben.
+Welche Buchstaben stehen in einem deutschen Text nebeneinander? Dieses Datenprojekt zählt Buchstabenverbindungen und macht ihre Häufigkeit in Netzwerk- und Chord-Diagrammen sichtbar. Eine Gesamtgrafik zeigt alle Buchstabenpaare; zwei ergänzende Teilansichten zeigen Vokalpaare und Konsonantenpaare getrennt. Dunkler Hintergrund und Farbverläufe zwischen den beteiligten Buchstaben verbinden die Darstellungen gestalterisch.
 
 Analyse und Abbildungen: **Peter Keller**. Die gezeigte Auswertung basiert auf einer lokal eingelesenen Textfassung von Thomas Manns *Buddenbrooks*. Sie beschreibt diesen Text, nicht die deutsche Sprache insgesamt.
 
 ## Abbildungen
 
-### Vokalpaare
+### Gesamtverbindungen
 
-![Vokalpaare in Buddenbrooks](exports/buchstabennetz_Buddenbrooks_folge_intervokal_dark.png)
+![Alle Buchstabenpaare in Buddenbrooks](exports/buchstabennetz_Buddenbrooks_folge_kreis_segmentgruppen_dark.png)
 
-[SVG herunterladen](exports/buchstabennetz_Buddenbrooks_folge_intervokal_dark.svg)
+[Gesamtgrafik als SVG herunterladen](exports/buchstabennetz_Buddenbrooks_folge_kreis_segmentgruppen_dark.svg)
 
-### Konsonantenpaare
+Die Übersicht enthält alle beobachteten Buchstabenpaare, einschließlich gemischter Vokal–Konsonant-Verbindungen und Doppelbuchstaben. Die Gegenrichtungen sind jeweils zusammengefasst.
 
-![Konsonantenpaare in Buddenbrooks](exports/buchstabennetz_Buddenbrooks_folge_interkonsonant_dark.png)
+### Teilansichten: Vokal- und Konsonantenpaare
 
-[SVG herunterladen](exports/buchstabennetz_Buddenbrooks_folge_interkonsonant_dark.svg)
+Als ergänzende *Small Multiples* vertiefen die beiden Ansichten jeweils eine Teilmenge derselben Untersuchung. Sie sind separat skaliert: Bandbreiten lassen sich nicht unmittelbar zwischen den beiden Grafiken vergleichen.
+
+| Vokalpaare · Intervokal | Konsonantenpaare · Interkonsonant |
+| --- | --- |
+| ![Vokalpaare in Buddenbrooks](exports/buchstabennetz_Buddenbrooks_folge_intervokal_dark.png) | ![Konsonantenpaare in Buddenbrooks](exports/buchstabennetz_Buddenbrooks_folge_interkonsonant_dark.png) |
+| [PNG öffnen](exports/buchstabennetz_Buddenbrooks_folge_intervokal_dark.png) · [SVG herunterladen](exports/buchstabennetz_Buddenbrooks_folge_intervokal_dark.svg) | [PNG öffnen](exports/buchstabennetz_Buddenbrooks_folge_interkonsonant_dark.png) · [SVG herunterladen](exports/buchstabennetz_Buddenbrooks_folge_interkonsonant_dark.svg) |
 
 ## Die Diagramme lesen
+
+Die Gesamtgrafik zeigt auch Doppelbuchstaben als innere Bänder und verwendet eine gemeinsame Winkelskala für die Bandanschlüsse. Die folgenden Hinweise zu voller Segmentnutzung, Außenbögen und Top 3 beziehen sich auf die beiden weiterentwickelten Teilansichten.
 
 - **Segmente:** Jeder Buchstabe hat ein eigenes Segment. Die Buchstaben stehen im Segment; die Konsonanten sind zusätzlich in grobe Gruppen eingeordnet. Diese Anordnung aggregiert keine Buchstaben. Die Einteilung ist eine Darstellungshilfe, keine phonetische Transkription: Ein Buchstabe kann je nach Wort unterschiedliche Laute repräsentieren.
 - **Innere Bänder:** Verbindungen zwischen unterschiedlichen Buchstaben. Gegenrichtungen werden addiert, etwa `ch + hc`. Der Farbverlauf verbindet die Segmentfarben und zeigt keine Richtung an.
