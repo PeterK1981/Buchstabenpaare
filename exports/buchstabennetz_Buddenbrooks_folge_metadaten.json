@@ -1,0 +1,26 @@
+{
+  "erstellt_utc": "2026-11-26T14:32:15.934564+00:00",
+  "datei": "E:\\Peter\\DataScience\\Buchstabennetz\\data\\Buddenbrooks.txt",
+  "angeforderte_quelle": "datei",
+  "angeforderte_url": null,
+  "demotext": false,
+  "sha256_eingelesener_text": "72634c972f2605363d096febae99d8d31f4861df742a21c12145a2a438241eb7",
+  "gutenberg_rahmen_entfernt": false,
+  "modus": "folge",
+  "wortgrenzen": true,
+  "alphabet": "abcdefghijklmnopqrstuvwxyzäöüß",
+  "top_kanten": 30,
+  "min_haeufigkeit": 2,
+  "selbstkanten_sichtbar": true,
+  "layout_seed": 42,
+  "woerter": 233212,
+  "buchstaben": 1236156,
+  "verbindungen": 1002944,
+  "sichtbare_verbindungen_anteil": 0.49168049262969815,
+  "versionen": {
+    "numpy": "2.1.3",
+    "pandas": "2.3.0",
+    "networkx": "3.5",
+    "matplotlib": "3.10.0"
+  }
+}

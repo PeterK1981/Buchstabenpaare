@@ -1,0 +1,40 @@
+{
+  "darstellung": "Chord mit flächigen Bändern",
+  "alle_verbindungen": true,
+  "gegenrichtungen_addiert": false,
+  "selbstverbindungen_enthalten": true,
+  "verbindungen_gesamt": 2486680,
+  "baender": 33,
+  "ringgewicht": {
+    "e": 616834,
+    "n": 454391,
+    "Weitere Konsonanten": 997200,
+    "i": 361851,
+    "Reibelaute": 621620,
+    "Verschlusslaute": 978928,
+    "Übrige Vokale": 715312,
+    "Selten / mehrdeutig": 227224
+  },
+  "gruppen": {
+    "e": "e",
+    "n": "n",
+    "i": "i",
+    "Übrige Vokale": "aouäöü",
+    "Verschlusslaute": "bdgkpt",
+    "Reibelaute": "fsvwzß",
+    "Weitere Konsonanten": "hlmr",
+    "Selten / mehrdeutig": "cjqxy"
+  },
+  "farben": {
+    "e": "#c45b28",
+    "n": "#247b92",
+    "i": "#7354a3",
+    "Übrige Vokale": "#8eb6ab",
+    "Verschlusslaute": "#9aa6bb",
+    "Reibelaute": "#c1ac89",
+    "Weitere Konsonanten": "#b49b9c",
+    "Selten / mehrdeutig": "#a6afa1"
+  },
+  "abbildung": "Peter Keller",
+  "buchstaben_ohne_verbindungen": []
+}

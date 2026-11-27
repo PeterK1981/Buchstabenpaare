@@ -1,0 +1,169 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="edge" attr.name="weight" attr.type="long"/>
+<key id="d0" for="node" attr.name="haeufigkeit" attr.type="long"/>
+<graph edgedefault="undirected"><node id="e">
+  <data key="d0">94</data>
+</node>
+<node id="n">
+  <data key="d0">77</data>
+</node>
+<node id="i">
+  <data key="d0">36</data>
+</node>
+<node id="h">
+  <data key="d0">31</data>
+</node>
+<node id="r">
+  <data key="d0">31</data>
+</node>
+<node id="t">
+  <data key="d0">32</data>
+</node>
+<node id="s">
+  <data key="d0">30</data>
+</node>
+<node id="a">
+  <data key="d0">35</data>
+</node>
+<node id="c">
+  <data key="d0">18</data>
+</node>
+<node id="d">
+  <data key="d0">24</data>
+</node>
+<node id="l">
+  <data key="d0">18</data>
+</node>
+<node id="u">
+  <data key="d0">23</data>
+</node>
+<node id="b">
+  <data key="d0">19</data>
+</node>
+<node id="g">
+  <data key="d0">14</data>
+</node>
+<node id="m">
+  <data key="d0">16</data>
+</node>
+<edge source="e" target="n">
+  <data key="d1">46</data>
+</edge>
+<edge source="e" target="i">
+  <data key="d1">26</data>
+</edge>
+<edge source="e" target="h">
+  <data key="d1">24</data>
+</edge>
+<edge source="e" target="r">
+  <data key="d1">24</data>
+</edge>
+<edge source="e" target="t">
+  <data key="d1">23</data>
+</edge>
+<edge source="e" target="s">
+  <data key="d1">21</data>
+</edge>
+<edge source="e" target="a">
+  <data key="d1">16</data>
+</edge>
+<edge source="e" target="c">
+  <data key="d1">14</data>
+</edge>
+<edge source="e" target="d">
+  <data key="d1">14</data>
+</edge>
+<edge source="e" target="l">
+  <data key="d1">14</data>
+</edge>
+<edge source="e" target="b">
+  <data key="d1">13</data>
+</edge>
+<edge source="e" target="g">
+  <data key="d1">12</data>
+</edge>
+<edge source="e" target="m">
+  <data key="d1">10</data>
+</edge>
+<edge source="e" target="u">
+  <data key="d1">9</data>
+</edge>
+<edge source="n" target="a">
+  <data key="d1">20</data>
+</edge>
+<edge source="n" target="i">
+  <data key="d1">19</data>
+</edge>
+<edge source="n" target="h">
+  <data key="d1">17</data>
+</edge>
+<edge source="n" target="d">
+  <data key="d1">16</data>
+</edge>
+<edge source="n" target="r">
+  <data key="d1">16</data>
+</edge>
+<edge source="n" target="s">
+  <data key="d1">16</data>
+</edge>
+<edge source="n" target="t">
+  <data key="d1">15</data>
+</edge>
+<edge source="n" target="u">
+  <data key="d1">14</data>
+</edge>
+<edge source="n" target="b">
+  <data key="d1">11</data>
+</edge>
+<edge source="n" target="c">
+  <data key="d1">11</data>
+</edge>
+<edge source="n" target="g">
+  <data key="d1">10</data>
+</edge>
+<edge source="i" target="s">
+  <data key="d1">11</data>
+</edge>
+<edge source="i" target="r">
+  <data key="d1">10</data>
+</edge>
+<edge source="i" target="d">
+  <data key="d1">9</data>
+</edge>
+<edge source="h" target="c">
+  <data key="d1">16</data>
+</edge>
+<edge source="h" target="s">
+  <data key="d1">13</data>
+</edge>
+<edge source="h" target="t">
+  <data key="d1">12</data>
+</edge>
+<edge source="h" target="r">
+  <data key="d1">11</data>
+</edge>
+<edge source="h" target="a">
+  <data key="d1">9</data>
+</edge>
+<edge source="h" target="b">
+  <data key="d1">9</data>
+</edge>
+<edge source="r" target="t">
+  <data key="d1">14</data>
+</edge>
+<edge source="t" target="s">
+  <data key="d1">16</data>
+</edge>
+<edge source="t" target="a">
+  <data key="d1">10</data>
+</edge>
+<edge source="s" target="a">
+  <data key="d1">12</data>
+</edge>
+<edge source="s" target="c">
+  <data key="d1">9</data>
+</edge>
+<edge source="d" target="u">
+  <data key="d1">10</data>
+</edge>
+</graph></graphml>

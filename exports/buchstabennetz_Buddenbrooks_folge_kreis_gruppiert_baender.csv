@@ -1,0 +1,37 @@
+﻿gruppe_a,gruppe_b,haeufigkeit
+Reibelaute,Reibelaute,5742
+Reibelaute,Selten / mehrdeutig,9673
+Reibelaute,Verschlusslaute,28403
+Reibelaute,Weitere Konsonanten,16717
+Reibelaute,e,45922
+Reibelaute,i,23020
+Reibelaute,n,7411
+Reibelaute,Übrige Vokale,57880
+Selten / mehrdeutig,Selten / mehrdeutig,65
+Selten / mehrdeutig,Verschlusslaute,4060
+Selten / mehrdeutig,Weitere Konsonanten,36307
+Selten / mehrdeutig,e,3052
+Selten / mehrdeutig,i,15576
+Selten / mehrdeutig,n,865
+Selten / mehrdeutig,Übrige Vokale,12533
+Verschlusslaute,Verschlusslaute,12707
+Verschlusslaute,Weitere Konsonanten,46712
+Verschlusslaute,e,98877
+Verschlusslaute,i,33501
+Verschlusslaute,n,35051
+Verschlusslaute,Übrige Vokale,63069
+Weitere Konsonanten,Weitere Konsonanten,25020
+Weitere Konsonanten,e,95627
+Weitere Konsonanten,i,31508
+Weitere Konsonanten,n,7499
+Weitere Konsonanten,Übrige Vokale,84923
+e,e,546
+e,i,44551
+e,n,59644
+e,Übrige Vokale,3336
+i,i,11
+i,n,28263
+i,Übrige Vokale,1498
+n,n,5038
+n,Übrige Vokale,46310
+Übrige Vokale,Übrige Vokale,12027

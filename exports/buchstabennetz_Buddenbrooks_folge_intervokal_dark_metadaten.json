@@ -1,0 +1,149 @@
+{
+  "darstellung": "Chord mit flächigen Bändern",
+  "alle_verbindungen": true,
+  "top3_richtungen": [
+    {
+      "paar": "ei",
+      "gesamt": 44551,
+      "richtungen": {
+        "ei": 24576,
+        "ie": 19975
+      }
+    },
+    {
+      "paar": "au",
+      "gesamt": 9682,
+      "richtungen": {
+        "au": 9569,
+        "ua": 113
+      }
+    },
+    {
+      "paar": "eu",
+      "gesamt": 2779,
+      "richtungen": {
+        "eu": 1868,
+        "ue": 911
+      }
+    }
+  ],
+  "gegenrichtungen_addiert": true,
+  "selbstverbindungen_enthalten": true,
+  "verbindungen_gesamt": 61969,
+  "buchstabenpaare": 25,
+  "baender": 25,
+  "innenbaender": 20,
+  "aussenboegen": 5,
+  "innenanschluesse_segmentfuellend": true,
+  "doppelvokal_prozent": {
+    "e": 0.8810857041423937,
+    "i": 0.017750810889315627,
+    "a": 0.7132598557343188,
+    "u": 0.08391292420403751,
+    "o": 1.1747809388565251
+  },
+  "doppelvokal_prozent_bezug": "alle Vokal–Vokal-Verbindungen einschließlich Doppelvokalen",
+  "selbstverbindungen_als_band": true,
+  "ringgewicht": {
+    "e": 48979,
+    "i": 46071,
+    "a": 11641,
+    "u": 13893,
+    "ä": 834,
+    "o": 2439,
+    "ö": 63,
+    "ü": 18
+  },
+  "farben": {
+    "e": "#f26b38",
+    "n": "#f99e61",
+    "i": "#ffd18a",
+    "a": "#159dba",
+    "u": "#2daebf",
+    "o": "#45bfc4",
+    "ü": "#5dd1ca",
+    "ä": "#75e2cf",
+    "ö": "#8df3d4",
+    "t": "#476ee8",
+    "d": "#5b80ed",
+    "g": "#7092f1",
+    "b": "#84a5f6",
+    "k": "#99b7fa",
+    "p": "#adc9ff",
+    "s": "#d79931",
+    "w": "#dfa843",
+    "f": "#e7b755",
+    "z": "#efc666",
+    "v": "#f7d578",
+    "ß": "#ffe48a",
+    "r": "#b75ccc",
+    "h": "#cf7bd2",
+    "l": "#e79ad8",
+    "m": "#ffb9de",
+    "c": "#6551c8",
+    "j": "#7a66d6",
+    "y": "#8f7ce4",
+    "q": "#a491f1",
+    "x": "#b9a6ff"
+  },
+  "gruppen": {
+    "Häufigste Buchstaben": "eni",
+    "Übrige Vokale": "aouäöü",
+    "Verschlusslaute": "bdgkpt",
+    "Reibelaute": "fsvwzß",
+    "Weitere Konsonanten": "hlmr",
+    "Selten / mehrdeutig": "cjqxy"
+  },
+  "gruppen_aggregiert": false,
+  "segment_minimum_grad": 3.3,
+  "gruppenluecke_grad": 5,
+  "buchstabenluecke_grad": 0.65,
+  "segmentluecken_grad": {
+    "e": 5.0,
+    "i": 5.0,
+    "a": 5.0,
+    "u": 5.0,
+    "o": 5.0,
+    "ü": 5.0,
+    "ä": 5.0,
+    "ö": 5.0
+  },
+  "aeussere_gruppennamen": false,
+  "bandanschluss_e_i": "direkt beidseits der gemeinsamen Segmentlücke",
+  "bandanschluss_a_i": "am Ende des i-Segments direkt an der Lücke zu a",
+  "band_winkel_pro_uebergang": 4.399393617806764e-05,
+  "abbildung": "Peter Keller",
+  "theme": "dark",
+  "hintergrund": "#11142e",
+  "band_farbverlauf": true,
+  "farbabstufung": "nach Häufigkeitsrang innerhalb der Gruppe von dunkel nach hell",
+  "buchstaben_ohne_verbindungen": [
+    "n",
+    "t",
+    "d",
+    "g",
+    "b",
+    "k",
+    "p",
+    "s",
+    "w",
+    "f",
+    "z",
+    "v",
+    "ß",
+    "r",
+    "h",
+    "l",
+    "m",
+    "c",
+    "j",
+    "y",
+    "q",
+    "x"
+  ],
+  "auswahl": "vokale",
+  "verbindungen_vor_auswahl": 1002944,
+  "filterregel": "Beide Enden im gewählten Buchstabensatz; keine neuen Nachbarschaften",
+  "vokale": "aeiouäöü",
+  "y_klassifikation": "Konsonant (orthografische Einteilung)"
+}

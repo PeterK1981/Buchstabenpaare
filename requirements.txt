@@ -1,0 +1,8 @@
+jupyterlab
+nbformat
+nbclient
+ipykernel
+numpy
+pandas
+matplotlib
+networkx
